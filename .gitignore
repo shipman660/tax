@@ -1,0 +1,9 @@
+data/raw/
+models/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.pyc
+
+predictions.csv
